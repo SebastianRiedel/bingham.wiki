@@ -13,4 +13,4 @@ The Bingham distribution is an antipodally symmetric (which means that p(x) = p(
 
 # Links
 
-The Nuklei library provides another open-source implementation of probability distributions on SO(3) and SE(3) data. Nuklei is a C++ library that implements kernel functions and kernel density estimation for SE(3) data. Nuklei also provides tools for manipulating SE(3) transformations, and for manipulating point clouds.
+The [Nuklei library](http://nuklei.sourceforge.net/) provides another open-source implementation of probability distributions on SO(3) and SE(3) data. Nuklei is a C++ library that implements kernel functions and kernel density estimation for SE(3) data. Nuklei also provides tools for manipulating SE(3) transformations, and for manipulating point clouds.
